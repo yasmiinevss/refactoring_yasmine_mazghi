@@ -2,8 +2,8 @@ package org.simplecash;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.simplecash.entity.*;
-import org.simplecash.repository.*;
+import org.simplecash.adapters.out.persistence.entity.*;
+import org.simplecash.adapters.out.persistence.repository.*;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
